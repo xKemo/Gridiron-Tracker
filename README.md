@@ -58,6 +58,8 @@ flowchart TD
 - `records`: composite key of player ID and game ID, attendance status, availability status, and reason. Foreign keys link each record to a player and game.
 
 ## Testing and edge cases
+**Automated SQLite tests:** Run `python -m unittest discover -s tests -v` from the project root. These starter tests cover SQL insertion, attendance upsert, and a database constraint. They do not yet prove that every UI workflow works. Results have not been independently run or verified.
+
 **Manual testing checklist (complete these on your laptop):**
 - Start the app with a fresh database, add a fictional player, and verify the roster shows the player.
 - Add a fictional game with fan attendance and capacity; verify the game appears.
