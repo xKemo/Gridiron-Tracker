@@ -7,6 +7,12 @@
 ## Project overview
 Gridiron Tracker is a Python application for football coaches and team staff to track player rosters, games, individual game attendance and availability, and fan turnout. The project combines information that otherwise might be kept in separate spreadsheets. Use only fictional data for classroom demonstrations.
 
+
+
+https://github.com/user-attachments/assets/6326f784-86fa-4b6c-ab7f-eb20fb756312
+
+
+
 ## Current features (existing prototype)
 - **Dashboard:** roster, game, and attendance totals; selected-game attendance and availability indicators; fan attendance chart.
 - **Roster:** add and view player names, numbers, positions, and class years.
