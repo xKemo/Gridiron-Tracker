@@ -9,7 +9,9 @@ Gridiron Tracker is a Python application for football coaches and team staff to 
 
 
 
-https://github.com/user-attachments/assets/6326f784-86fa-4b6c-ab7f-eb20fb756312
+
+https://github.com/user-attachments/assets/1b448b7c-f8cc-495a-8ca3-b371c94bae07
+
 
 
 
